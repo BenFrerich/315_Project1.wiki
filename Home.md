@@ -8,4 +8,4 @@ Our approach: Our approach to this project was to have an underlying table struc
 
 9-27-19: With the needed database functions finished. We then contacted Paul on the next steps that we needed to take. He then met with us and helped us implement MyRulesBaseListener for select. With this information we could start testing our grammar with select. After select, we began implementing the other commands needed for the database.
 
-10-2-19: 
+10-2-19:
